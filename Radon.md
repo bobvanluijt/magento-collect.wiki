@@ -8,7 +8,7 @@ Radon is formed as one intermediate step in the normal radioactive decay chains 
 
 ***
 
-## Our Polymer element Radon
+## The Polymer element Radon
 
 `<radon-...>` is used for communication with the API and _'pulling'_ or _'pushing'_ information. It is in that sense, not a solid form and can be compared to gas. 
 
